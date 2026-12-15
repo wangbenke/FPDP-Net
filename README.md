@@ -3,7 +3,6 @@ FPDP-Net: A Frangi Prior-Guided Dual-Branch Parallel Segmentation Network for Ac
 
 Hao Wang, Hongyu Guo, Chenyu Li, Xianchao Hou, Xiaodong Yuan
 
-IEEE Transactions on Medical Imaging - [TODO: add paper link]
 
 Overview
 FPDP-Net is a 2D segmentation network for cerebral vessels in digital subtraction angiography (DSA) images. It consists of four components:
