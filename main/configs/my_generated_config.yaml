@@ -1,0 +1,58 @@
+BASE:
+- ''
+DIS: false
+WORLD_SIZE: 1
+SEED: 1234
+AMP: true
+EXPERIMENT_ID: my_dsa_1
+SAVE_DIR: E:/DIAS/runs
+MODEL_PATH: E:/DIAS/runs/TCANet_260424_104418
+WANDB:
+  PROJECT: CVSS_FSL
+  TAG: ''
+  MODE: offline
+DATASET:
+  TRAIN_IMAGE_PATH: E:/DIAS/data/training/images
+  TRAIN_LABEL_PATH: E:/DIAS/data/training/labels
+  VAL_IMAGE_PATH: E:/DIAS/data/validation/images
+  VAL_LABEL_PATH: E:/DIAS/data/validation/labels
+  TEST_IMAGE_PATH: E:/DLmodel/DDPM/data/training/raw
+  TEST_LABEL_PATH: E:/DLmodel/DDPM/data/training/complete
+  STRIDE: 32
+  PATCH_SIZE:
+  - 64
+  - 64
+  NUM_EACH_EPOCH: 50000
+  WITH_VAL: true
+  INPUT_MODE: frangi
+DATALOADER:
+  BATCH_SIZE: 256
+  PIN_MEMORY: true
+  NUM_WORKERS: 4
+MODEL:
+  TYPE: TCANet
+  FUSION: cgf
+TRAIN:
+  DO_BACKPROP: false
+  VAL_NUM_EPOCHS: 5
+  SAVE_PERIOD: 1
+  MNT_MODE: max
+  MNT_METRIC: AUC
+  EARLY_STOPPING: 100
+  EPOCHS: 100
+  WEIGHT_DECAY: 0.01
+  WARMUP_EPOCHS: 10
+  BASE_LR: 0.0005
+  WARMUP_LR: 5e-07
+  MIN_LR: 5e-06
+  LR_SCHEDULER:
+    NAME: cosine
+    DECAY_EPOCHS: 30
+    DECAY_RATE: 0.1
+  OPTIMIZER:
+    NAME: adamw
+    EPS: 1.0e-08
+    BETAS:
+    - 0.9
+    - 0.999
+    MOMENTUM: 0.9
