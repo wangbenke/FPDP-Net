@@ -149,24 +149,7 @@ DATALOADER.BATCH_SIZE	batch size
 TRAIN.EPOCHS	maximum number of epochs
 For the single-channel baselines use DATASET.INPUT_MODE: raw and MODEL.IN_CHANNELS: 1. For the Raw-Raw ablation use DATASET.INPUT_MODE: rawraw.
 
-Model weights
-Pretrained FPDP-Net checkpoints for DIAS and DSCA: [TODO: add download link]
 
-Citation
-If you find this repository useful, please cite our paper:
-
-bibtex
-
-
-@article{wang2026fpdpnet,
-  title   = {FPDP-Net: A Frangi Prior-Guided Dual-Branch Parallel Segmentation Network for Accurate Cerebral Vessel Segmentation in DSA},
-  author  = {Wang, Hao and Guo, Hongyu and Li, Chenyu and Hou, Xianchao and Yuan, Xiaodong},
-  journal = {IEEE Transactions on Medical Imaging},
-  year    = {2026}
-}
-The entry will be updated once the paper is accepted.
-
-License
 This project is released under the Apache License 2.0; see LICENSE.
 
 Acknowledgements
